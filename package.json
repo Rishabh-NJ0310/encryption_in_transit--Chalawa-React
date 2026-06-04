@@ -1,0 +1,49 @@
+{
+  "name": "chalawa-web",
+  "version": "1.0.0",
+  "description": "Encryption-in-transit for React / Next.js — powered by the Web Crypto API (no Node.js required)",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "encryption",
+    "decryption",
+    "web-crypto",
+    "aes-gcm",
+    "ecdh",
+    "react",
+    "nextjs",
+    "frontend",
+    "browser",
+    "security",
+    "transit",
+    "chalawa"
+  ],
+  "author": "nullpointer0310",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rishabh-NJ0310/encryption_in_transit--Chalawa-React.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rishabh-NJ0310/encryption_in_transit--Chalawa-React/issues"
+  },
+  "homepage": "https://github.com/Rishabh-NJ0310/encryption_in_transit--Chalawa-React#readme",
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
