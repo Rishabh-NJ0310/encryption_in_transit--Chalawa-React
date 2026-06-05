@@ -1,11 +1,11 @@
-import { defineConfig } from "tsup";
+import {defineConfig} from 'tsup'
 
 export default defineConfig({
-  entry: ["src/index.ts"],
-  format: ["cjs", "esm"],
-  dts: true,
-  sourcemap: true,
-  clean: true,
-  treeshake: true,
-  // No external deps — pure Web Crypto
+    format: ['cjs', 'esm'],
+    entry: ['src/index.ts'],
+    dts: true,
+    shims: true,
+    skipNodeModulesBundle: true,
+    clean: true,
 });
+
